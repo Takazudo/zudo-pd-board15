@@ -1,10 +1,18 @@
 # USB-PD Board 15 V
 
-This board is designed for a 15 V USB-PD input. The 40-byte controller image belongs to the historical source and is absent from this checkout.
+This board is designed for a 15 V USB-PD input. The checkout contains partial design source. It lacks the symbol library `symbols/zudo-pd.kicad_sym` required to rebuild the schematic.
 
-This repository contains the board specification, schematic-generation helpers and two pogo-pad footprints. The required symbol library is absent, so the schematic cannot yet be rebuilt from this checkout.
+## Included files
 
-The schematic, PCB and production package are also absent. Hardware verification and release remain pending.
+- `boards/zudo-pd-board15/` contains the main KiCad project settings (`zudo-pd-board15.kicad_pro`) and separate draft settings (`zudo-pd-board15-draft.kicad_pro`). Both point to the same missing schematic, `zudo-pd-board15.kicad_sch`.
+- `scripts/schgen/` contains the board specification (`board_p15_spec.py`), schematic generator (`gen_schematic.py`) and helpers (`schgen_core.py` and `sexp.py`).
+- `footprints/kicad/zudo-power.pretty/` contains two pogo-pad footprints with 2.54 mm pitch, one with four pads and one with eight.
+
+## Verification limits
+
+Static checks compared file hashes and confirmed that only the project filenames, sheet references and display names changed in the two settings files. Neither project was opened in KiCad for this review.
+
+This checkout includes no generated schematic, PCB layout or production package. The historical source includes a 40-byte controller image that is absent here. Hardware verification, assembly readiness and release remain unconfirmed.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43) · [Repository](https://github.com/Takazudo/zudo-pd-board15)
 
