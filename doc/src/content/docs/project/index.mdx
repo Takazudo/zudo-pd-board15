@@ -9,7 +9,8 @@ This board is designed for a 15 V USB-PD input. The checkout contains partial de
 
 - `boards/zudo-pd-board15/` contains the main KiCad project settings (`zudo-pd-board15.kicad_pro`) and separate draft settings (`zudo-pd-board15-draft.kicad_pro`). Both point to the same missing schematic, `zudo-pd-board15.kicad_sch`.
 - `scripts/schgen/` contains the board specification (`board_p15_spec.py`), schematic generator (`gen_schematic.py`) and helpers (`schgen_core.py` and `sexp.py`).
-- `footprints/kicad/zudo-power.pretty/` contains two pogo-pad footprints with 2.54 mm pitch, one with four pads and one with eight.
+- Both KiCad library tables in `boards/zudo-pd-board15/` use project-relative paths. `sym-lib-table` points to the missing symbol library.
+- `fp-lib-table` points to `footprints/kicad/zudo-power.pretty/`. This partial library contains only two pogo-pad footprints with 2.54 mm pitch, one with four pads and one with eight.
 
 ## Verification limits
 
