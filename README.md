@@ -1,8 +1,10 @@
 # USB-PD Board 15 V
 
-15 V input design. The reference image contains 40 bytes.
+This board is designed for a 15 V USB-PD input. The 40-byte controller image belongs to the historical source and is absent from this checkout.
 
-This review tree contains documentation only. It includes no design files, firmware, models or production package. It establishes no hardware acceptance or release.
+This repository contains the board specification, schematic-generation helpers and two pogo-pad footprints. The required symbol library is absent, so the schematic cannot yet be rebuilt from this checkout.
+
+The schematic, PCB and production package are also absent. Hardware verification and release remain pending.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43) · [Repository](https://github.com/Takazudo/zudo-pd-board15)
 
