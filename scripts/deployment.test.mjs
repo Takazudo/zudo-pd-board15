@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import { checkRemote, checkMain } from './deploy.mjs';
 
 const sha = 'a'.repeat(40);
-const version = { id: 'v1', annotations: { 'workers/message': 'zudo-pd-board15-docs ' + sha } };
+const version = { id: 'v1', metadata: { source: 'cf_cli' }, annotations: { 'workers/message': 'zudo-pd-board15-docs ' + sha } };
 const active = { version_id: 'v1', percentage: 100 };
-const deployment = { source: 'api', versions: [active] };
+const deployment = { source: 'cf_cli', annotations: { 'workers/triggered_by': 'deployment' }, versions: [active] };
 
 test('accept current main and known single-version rollout', () => {
   checkMain(sha, sha);
@@ -19,4 +19,20 @@ test('reject stale, conflicting or unidentified state', () => {
   for (const versions of [[], [active, active], [{ ...active, percentage: 50 }]]) {
     assert.throws(() => checkRemote({ ...deployment, versions }, version));
   }
+});
+
+test('accept only the original full-traffic dashboard reservation', () => {
+  const initial = {
+    id: '9e34c272-cf4b-4f38-a4b7-4dcded910c9f', number: 1, metadata: { source: 'dash' },
+  };
+  const template = {
+    id: '1f87f119-3521-40fc-bfa0-6109c49ec08f', source: 'dash_template',
+    versions: [{ version_id: initial.id, percentage: 100 }],
+  };
+  assert.equal(checkRemote(template, initial, 1), null);
+  assert.throws(() => checkRemote(template, initial, 2));
+  assert.throws(() => checkRemote({ ...template, id: 'other' }, initial, 1));
+  assert.throws(() => checkRemote(template, { ...initial, id: 'other' }, 1));
+  assert.throws(() => checkRemote({ ...template, versions: [...template.versions, active] }, initial, 1));
+  assert.throws(() => checkRemote({ ...deployment, annotations: {} }, version, 2));
 });
