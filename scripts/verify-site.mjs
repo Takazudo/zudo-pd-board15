@@ -17,7 +17,8 @@ function files(root) {
 }
 
 assert.deepEqual(config.worker, {
-  name: 'zudo-pd-board15-docs', compatibilityDate: '2026-12-12',
+  name: 'zudo-pd-board15-docs', compatibilityDate: '2027-01-01',
+  observability: { enabled: true },
   workersDev: false, previewUrls: false,
   assets: { htmlHandling: 'auto-trailing-slash', notFoundHandling: '404-page' },
 });
