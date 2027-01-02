@@ -1,0 +1,267 @@
+{
+  "schema": "board15/interface/1",
+  "variant": "P15 r1",
+  "repository": "Takazudo/zudo-pd",
+  "revision": "f700caa21759c2ef99a6296e100664f996eb4b43",
+  "adoption": "4a0741fabf8d2332848a3740708aab26b8504133",
+  "status": "Static reference only. Rebuild, programming and hardware acceptance pending.",
+  "designTarget": {
+    "volts": 15,
+    "amps": 3
+  },
+  "counts": {
+    "footprints": 32,
+    "pads": 105,
+    "segments": 293,
+    "vias": 47,
+    "zones": 1,
+    "symbols": 29
+  },
+  "frame": "PCB file coordinates in mm from upper left, +X right and +Y down",
+  "size": [
+    27,
+    40
+  ],
+  "mounts": {
+    "MH1": [
+      4,
+      4
+    ],
+    "MH2": [
+      23,
+      4
+    ],
+    "MH3": [
+      12.8,
+      32.6
+    ]
+  },
+  "mountDiameter": 3.2,
+  "JOUT1": {
+    "layer": "F.Cu",
+    "at": [
+      12.9,
+      37.7
+    ],
+    "degrees": 0,
+    "pin1": [
+      6.55,
+      37.7
+    ],
+    "pitchX": 2.54,
+    "pins": [
+      "VBUS_OUT",
+      "VBUS_OUT",
+      "ATT",
+      "PDOK",
+      "GND",
+      "GND"
+    ]
+  },
+  "repeatedPads": {
+    "J1.0": [
+      "GND",
+      "GND",
+      "GND",
+      "GND"
+    ]
+  },
+  "noConnect": [
+    "U1.3",
+    "U1.14",
+    "U1.15",
+    "U1.17",
+    "U1.19",
+    "J2.4"
+  ],
+  "files": [
+    {
+      "source": "boards/board-p15/board-p15-draft.kicad_pcb",
+      "blob": "9508eca70cec4f1c0c40859cfe6ee874743e5b52",
+      "bytes": 252764,
+      "sha256": "97acc5f4c712f0be01dbc5d6809a5bd17ecdceb97f3e6a831bef94500117d065",
+      "mode": "100644",
+      "hold": "Embedded library rights unresolved"
+    },
+    {
+      "source": "boards/board-p15/board-p15.kicad_sch",
+      "blob": "47772097bb3e760480bbe4a54641d3961d4d4b13",
+      "bytes": 103829,
+      "sha256": "bdb1c38b351471748e4b04c179afa3b2dc902fe3bea6f75ca5a13a318b5273cd",
+      "mode": "100644",
+      "hold": "Embedded library rights unresolved"
+    },
+    {
+      "source": "boards/board-p15/nvm/stusb4500-15v.bin",
+      "blob": "60d0f4dfd71d495f4fd2f102464ef4532fd34c16",
+      "bytes": 40,
+      "sha256": "76622e14862e53cf318b24eb662f7dc9f34d48134867cf954b30c195c26e8eeb",
+      "mode": "100644",
+      "hold": "Controller image provenance and notice review pending"
+    },
+    {
+      "source": "boards/board-p15/nvm/stusb4500-15v.json",
+      "blob": "6febe75ebb6d513dec3d69bd83f5497531720bf6",
+      "bytes": 3565,
+      "sha256": "1734baffec3c356b687cfdb06a87fad5402c18a0fecb3ea7d0d7f1b9f56e945c",
+      "mode": "100644",
+      "hold": "Controller image provenance and notice review pending"
+    },
+    {
+      "source": "boards/board-p15/shared-reference.json",
+      "blob": "4064ac2677e6056aea70056bd622d0c7c25aaaf4",
+      "bytes": 5640,
+      "sha256": "39153522969adcbd6608aeccc5fadb6e41e33f81a231287fe907c69073baea74",
+      "mode": "100644",
+      "hold": "Reference metadata only"
+    },
+    {
+      "source": "boards/board-p15/fp-lib-table",
+      "blob": "50d1d3514d7f19b9a4488d59b427f9628fbb0a12",
+      "bytes": 151,
+      "sha256": "ce60ef4b91dee74f1fbc4118d3b6406585b6a2ff76aa583c4bb313c1c396a03c",
+      "mode": "100644",
+      "target": "boards/zudo-pd-board15/fp-lib-table",
+      "targetSha256": "ce60ef4b91dee74f1fbc4118d3b6406585b6a2ff76aa583c4bb313c1c396a03c",
+      "change": "unchanged"
+    },
+    {
+      "source": "boards/board-p15/sym-lib-table",
+      "blob": "4a1f6318f4557dea2738a3756490b6ee20190941",
+      "bytes": 143,
+      "sha256": "cc88b980c549b1279baf32416cc123de820ef0913793fcd9abb88da02430c877",
+      "mode": "100644",
+      "target": "boards/zudo-pd-board15/sym-lib-table",
+      "targetSha256": "cc88b980c549b1279baf32416cc123de820ef0913793fcd9abb88da02430c877",
+      "change": "unchanged"
+    },
+    {
+      "source": "boards/board-p15/board-p15-draft.kicad_pro",
+      "blob": "d14a3ffe6e1940e742b3718733f277b53d53e887",
+      "bytes": 17114,
+      "sha256": "deee6221a99b7b231f69a935f0cc544b4a399110f0ecd24a57fcb1fdee31149f",
+      "mode": "100644",
+      "target": "boards/zudo-pd-board15/zudo-pd-board15-draft.kicad_pro",
+      "targetSha256": "f323adad177f112d9ea1edbc3b79ae5293cd3093e26256a2c6fbe0ad1df955a7",
+      "change": "project filename and sheet pointers"
+    },
+    {
+      "source": "boards/board-p15/board-p15.kicad_pro",
+      "blob": "3f68424b55700f00c4b2d23cfd7764e13e37c265",
+      "bytes": 16537,
+      "sha256": "8f2d56bbd68916153857656f7d40f23cfa55b20dc5c9cbd17a94c6d429e1013e",
+      "mode": "100644",
+      "target": "boards/zudo-pd-board15/zudo-pd-board15.kicad_pro",
+      "targetSha256": "0c06a8b1dec31af82c5bede58e67486384fd402de1489aa62c1f27d9874fe8a1",
+      "change": "project filename and sheet pointers"
+    },
+    {
+      "source": "footprints/kicad/zudo-power.pretty/PogoPad_1x04_P2.54mm.kicad_mod",
+      "blob": "65b5d9c61556b343b2044c0aff52f8bcd8ddf375",
+      "bytes": 1850,
+      "sha256": "db6479adc4c0056e9c85a08296071bfe0a4472acd48882db683f36d925befdf6",
+      "mode": "100644",
+      "target": "footprints/kicad/zudo-power.pretty/PogoPad_1x04_P2.54mm.kicad_mod",
+      "targetSha256": "db6479adc4c0056e9c85a08296071bfe0a4472acd48882db683f36d925befdf6",
+      "change": "unchanged"
+    },
+    {
+      "source": "footprints/kicad/zudo-power.pretty/PogoPad_1x08_P2.54mm.kicad_mod",
+      "blob": "69247fc4e823422f95f4c9d447c1a4d2ba849bab",
+      "bytes": 2602,
+      "sha256": "3d619e34d7fbee89111e47f55f7c4916477dfba80636a6b38396d3d572899ab7",
+      "mode": "100644",
+      "target": "footprints/kicad/zudo-power.pretty/PogoPad_1x08_P2.54mm.kicad_mod",
+      "targetSha256": "3d619e34d7fbee89111e47f55f7c4916477dfba80636a6b38396d3d572899ab7",
+      "change": "unchanged"
+    },
+    {
+      "source": "scripts/schgen/board_p15_spec.py",
+      "blob": "0e37726869c67f97bd1873cfc1eb9eada1fe8cbc",
+      "bytes": 5427,
+      "sha256": "c20281447c89f32e4ed7b7bcd86e9b5bc36df7b24fe522f8f2860a07870cd713",
+      "mode": "100644",
+      "target": "scripts/schgen/board_p15_spec.py",
+      "targetSha256": "d0282bf08e068fb636e3cae503e07cfc7473b5fe80447a3bb0bf2c98142a7744",
+      "change": "OUT only"
+    },
+    {
+      "source": "scripts/schgen/gen_schematic.py",
+      "blob": "15b78d5422794024cb6151ba1ebdf7b343e23561",
+      "bytes": 992,
+      "sha256": "56e46fca2a0a021a5f5775d8dfd7b087cbc4def35371d4a04c9014f16f4b5ba8",
+      "mode": "100755",
+      "target": "scripts/schgen/gen_schematic.py",
+      "targetSha256": "56e46fca2a0a021a5f5775d8dfd7b087cbc4def35371d4a04c9014f16f4b5ba8",
+      "change": "unchanged"
+    },
+    {
+      "source": "scripts/schgen/schgen_core.py",
+      "blob": "444f6703a03dd85fcb91c9688688af5a96191517",
+      "bytes": 13464,
+      "sha256": "f70f8597632c73909c1a63eee4bc5873a2ed55dbef61675a3fcd66a75448de51",
+      "mode": "100644",
+      "target": "scripts/schgen/schgen_core.py",
+      "targetSha256": "f70f8597632c73909c1a63eee4bc5873a2ed55dbef61675a3fcd66a75448de51",
+      "change": "unchanged"
+    },
+    {
+      "source": "scripts/schgen/sexp.py",
+      "blob": "0215b215954fb51d77e62af5bdde6b5f76baa25c",
+      "bytes": 1941,
+      "sha256": "ba08b45d7c9bab16242687f0826bd252207ce5973a326202cbfd7063e940c920",
+      "mode": "100644",
+      "target": "scripts/schgen/sexp.py",
+      "targetSha256": "ba08b45d7c9bab16242687f0826bd252207ce5973a326202cbfd7063e940c920",
+      "change": "unchanged"
+    },
+    {
+      "source": "scripts/pcb/board-p15/build-draft.py",
+      "blob": "61c72ec7feb6087cb087cb7b6e1b154a53fd9045",
+      "bytes": 12366,
+      "sha256": "d81b8882219dd380c8c21f752e985929d1fd13d98905632d447a90b7034dac20",
+      "mode": "100644",
+      "hold": "Historical tool dependencies and output paths require review"
+    },
+    {
+      "source": "scripts/pcb/board-p15/nvm-image.py",
+      "blob": "f449a26374ac05a5073574d91181cac9dabcc9ac",
+      "bytes": 7924,
+      "sha256": "01187cba4116289f4a155498e82c3f49b774450dbde7d7e411e07981c63e9dbc",
+      "mode": "100644",
+      "hold": "Historical tool dependencies and output paths require review"
+    },
+    {
+      "source": "scripts/pcb/board-p15/pcb-net-parity.py",
+      "blob": "6e009b89f2522887f5c9bdb2dfe4e943ed400a47",
+      "bytes": 2099,
+      "sha256": "5d00c3e2773c9ccba61b7cf49106165a24febc707467ec780b19fc80d975c2e4",
+      "mode": "100644",
+      "hold": "Historical tool dependencies and output paths require review"
+    },
+    {
+      "source": "scripts/pcb/board-p15/test_verify_shared_reference.py",
+      "blob": "b978ae1f3c958c0221fa010bbea360a803fad7ef",
+      "bytes": 7012,
+      "sha256": "10b0f743c445fb50e060a57f4036d88371f82571db26f47166f9a1864f262941",
+      "mode": "100644",
+      "hold": "Historical tool dependencies and output paths require review"
+    },
+    {
+      "source": "scripts/pcb/board-p15/verify-shared-reference.py",
+      "blob": "2f84901c3ead866d77e54a137baaef885b23e1f1",
+      "bytes": 10695,
+      "sha256": "d760fefe8268635fbba946556885632e5fea3e36743536c7aaf72af9cdb3ecff",
+      "mode": "100644",
+      "hold": "Historical tool dependencies and output paths require review"
+    },
+    {
+      "source": "scripts/pcb/board-p15/zener-choice.py",
+      "blob": "bf54ac96c1c976ee99ba8f5860a83efa9571cb3f",
+      "bytes": 3723,
+      "sha256": "f84f8c2ba59ea7ed045202a065c5ffcc2ca3f1652d531a0e5e7500f02730c1cf",
+      "mode": "100644",
+      "hold": "Historical tool dependencies and output paths require review"
+    }
+  ]
+}
